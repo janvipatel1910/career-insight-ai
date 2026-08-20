@@ -1,31 +1,17 @@
 function Header() {
   return (
-    <header
-      style={{
-        backgroundColor: "#0F172A",
-        color: "white",
-        padding: "30px",
-        borderRadius: "12px",
-        marginBottom: "30px",
-      }}
-    >
-      <h1
-        style={{
-          margin: 0,
-          fontSize: "36px",
-        }}
-      >
-        Career Insight AI
-      </h1>
-
-      <p
-        style={{
-          marginTop: "10px",
-          color: "#CBD5E1",
-        }}
-      >
-        AI-Powered Job Readiness Platform
-      </p>
+    <header className="site-header">
+      <a className="brand" href="#top" aria-label="Career Insight AI home">
+        <span className="brand-mark" aria-hidden="true">
+          CI
+        </span>
+        <span>
+          Career Insight <strong>AI</strong>
+        </span>
+      </a>
+      <a className="header-link" href="#assessment-title">
+        Start assessment
+      </a>
     </header>
   );
 }
