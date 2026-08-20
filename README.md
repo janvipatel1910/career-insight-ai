@@ -2,6 +2,10 @@
 
 Career Insight AI is a responsive career-readiness assessment for graduates and career changers. It replaces vague skill checklists with transparent weighted scoring, evidence levels and a focused 30-day action plan.
 
+## Live demo
+
+[Open Career Insight AI](https://janvipatel1910.github.io/career-insight-ai/)
+
 ## Why this project exists
 
 Job seekers often know which tools they have studied but struggle to answer a more important question: **what can I prove?**
@@ -53,6 +57,8 @@ npm run lint
 npm test
 npm run build
 ```
+
+Every push to `main` runs the same checks and deploys the production build to GitHub Pages through GitHub Actions.
 
 ## Project structure
 
